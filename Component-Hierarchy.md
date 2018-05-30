@@ -1,1 +1,5 @@
-Component Hierarchy
+# Component Hierarchy
+* App
+* NavBar
+* MainPage
+* Footer
