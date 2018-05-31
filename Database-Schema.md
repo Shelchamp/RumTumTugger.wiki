@@ -44,7 +44,7 @@
 | --------------- |:-------------:| ------------------------:|
 | id              |   integer     |   not null, primary key  |
 | post_id         |   integer     |   foreign key (references posts), not null, indexed      |
-| tag_id          |   integer     |   foreign key (references tags) not null, indexed        |
+| tag_id          |   integer     |   foreign key (references tags), not null, indexed       |
 
 
 ### likes
