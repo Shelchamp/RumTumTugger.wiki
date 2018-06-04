@@ -18,7 +18,7 @@
 * PostFormContainer + PostForm
   * Route: /#/post/new
 
-#Session
+# Session
 * SessionFormContainer + SessionForm
 Route: /#/login and /#/signup
 
