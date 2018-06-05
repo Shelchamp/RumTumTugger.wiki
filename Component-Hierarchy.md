@@ -1,24 +1,25 @@
 # Component Hierarchy
-* Root
-  * App
-    * NavBar
-    * MainPage
-    * Footer
+* `Root`
+  * `App`
+    * `NavBar`
+    * `MainPage`
+    * `Footer`
 
 # Posts
-* PostIndexContainer + PostIndex
-  * Route: /#/dashboard
+* `PostIndexContainer` + `PostIndex`
+  * Route: `/#/dashboard`
+  * State: `users`, `posts`
   * Components
-    * PostIndexItem
-    * State:
+    * `PostIndexItem`
+    * State: `users[:id]`, `posts[:id]`
+    
+    * `PostShowContainer` + `PostShow`
+    * Route: `/#/post/:postId`
 
-* PostShowContainer + PostShow
-  * Route: /#/post/:postId
-
-* PostFormContainer + PostForm
-  * Route: /#/post/new
+    * `PostFormContainer` + `PostForm`
+    * Route: `/#/post/new`
 
 # Session
-* SessionFormContainer + SessionForm
-Route: /#/login and /#/signup
+* `SessionFormContainer` + `SessionForm`
+Route: `/#/login` and `/#/signup`
 
