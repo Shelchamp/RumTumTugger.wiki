@@ -1,34 +1,35 @@
 RumTumTugger is a Tumblr clone that allows users to create and like posts with text and images in the body. Posts show up in a feed on the user's dashboard, and users can like posts by other users.
 
-MVP List
+# MVP List
 
-* User Auth
-* Host on Heroku
-* Production README
+## 1. User Auth
 
+## 2. Host on Heroku
 
-* Posts form for various post types
+## 3. Posts form for various post types
   * Adequate styling
   * Smooth, bug-free navigation
   * Seeded with info to demonstrate this feature
 
 
-* Feed 
+## 4. Feed 
   * Adequate styling
   * Smooth, bug-free navigation
   * Seeded with info to demonstrate this feature
 
 
-* Follows
+## 5. Follows
   * Adequate styling
   * Smooth, bug-free navigation
   * Seeded with info to demonstrate this feature
 
 
-* Likes
+## 6. Likes
   * Adequate styling
   * Smooth, bug-free navigation
   * Seeded with info to demonstrate this feature
+
+## 7. Production README
 
 * Bonus: Reblog
 * Bonus: User show page (blog)
