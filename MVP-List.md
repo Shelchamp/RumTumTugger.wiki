@@ -1,4 +1,4 @@
-
+RumTumTugger is a Tumblr clone that allows users to create and like posts with text and images in the body. Posts show up in a feed on the user's dashboard, and users can like posts by other users.
 
 MVP List
 
