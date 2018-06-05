@@ -34,5 +34,6 @@ RumTumTugger is a Tumblr clone that allows users to create and like posts with t
 
 ## 7. Production README (TBD)
 
+* Bonus: Users can search posts by tag
 * Bonus: Reblog
 * Bonus: User show page (blog)
