@@ -3,11 +3,11 @@
 | column name     | data type     | details                  |
 | --------------- |:-------------:| ------------------------:|
 | id              |   integer     |   not null, primary key  |
-| username        |   string      |   not null, indexed      |
+| username        |   string      |   unique, not null, indexed      |
+| image_url       |   string      |                          |
+| bio             |   text        |                          |
 | password_digest |   string      |   not null               |
 | session_token   |   string      |   not null, indexed      |
-| follower_id     |   integer     |   foreign key (references users), indexed                       |
-
 
 ### following
 --------------------------------------------------------------
@@ -18,6 +18,15 @@
 | followee_id     |   integer     |   foreign key (references users), not null, indexed      |
 | follower_id     |   integer     |   foreign key (references users), not null, indexed      |
 
+### posts
+--------------------------------------------------------------
+
+| column name     | data type     | details                  |
+| --------------- |:-------------:| ------------------------:|
+| id              |   integer     |   not null, primary key  |
+| title           |   string      |   not null               |
+| body            |   text        |   not null               |
+| user_id         |   integer     |   foreign key (references users), not null, indexed      |
 
 ### tags
 --------------------------------------------------------------
@@ -25,7 +34,7 @@
 | column name     | data type     | details                  |
 | --------------- |:-------------:| ------------------------:|
 | id              |   integer     |   not null, primary key  |
-| tag             |   string      |   not null               |
+| tag             |   string      |   not null, indexed      |
 
 
 ### taggings
