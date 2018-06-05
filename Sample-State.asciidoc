@@ -1,5 +1,5 @@
 ## Rum Tum Tugger Sample State
-
+```js
 {
   entities: {
 
@@ -40,3 +40,4 @@
     session: { id: 328427 }
   }
 }
+```
