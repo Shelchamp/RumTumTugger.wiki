@@ -9,8 +9,8 @@
 * PostIndexContainer + PostIndex
   * Route: /#/dashboard
   * Components
-    *PostIndexItem
-      *State:
+    * PostIndexItem
+    * State:
 
 * PostShowContainer + PostShow
   * Route: /#/post/:postId
