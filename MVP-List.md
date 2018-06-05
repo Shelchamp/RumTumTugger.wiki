@@ -2,7 +2,10 @@ RumTumTugger is a Tumblr clone that allows users to create and like posts with t
 
 # MVP List (TBD)
 
-## 1. User Auth (TBD)
+## 1. New account, login, logout, guest/demo login (TBD)
+  * Users can sign up, sign in, log out
+  * Users can use a demo account to navigate site
+  * Users can't create or see posts unless logged in. Logged in users can't see sign up / sign in page
 
 ## 2. Host on Heroku (TBD)
 
