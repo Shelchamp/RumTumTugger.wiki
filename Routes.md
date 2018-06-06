@@ -1,3 +1,7 @@
+## HTML
+
+* GET / StaticPagesController#root
+
 ## Frontend Routes
 
 * / - stage page
