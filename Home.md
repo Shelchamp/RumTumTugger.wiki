@@ -9,4 +9,4 @@ RumTumTugger (not)Live
 * [MVP List](https://github.com/Shelchamp/RumTumTugger/wiki/MVP-List)
 * [Routes](https://github.com/Shelchamp/RumTumTugger/wiki/Routes)
 * [Sample State](https://github.com/Shelchamp/RumTumTugger/wiki/Sample-State)
-* [Wireframes](https://github.com/Shelchamp/RumTumTugger/wiki/Wireframes)
+
