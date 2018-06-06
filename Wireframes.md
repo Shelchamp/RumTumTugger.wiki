@@ -1,6 +1,6 @@
 # Login
 
-![Sign Up / Login / Logout]([![Logout.png](https://s33.postimg.cc/69rzfojov/Logout.png)](https://postimg.cc/image/9gmizb44r/))
+![](https://s33.postimg.cc/69rzfojov/Logout.png)
 
 # Dashboard
 
