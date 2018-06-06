@@ -23,12 +23,12 @@
     * `PostFormContainer` + `PostForm`
     * Route: `/#/post/new`
 
-## PostForm will change based on formType
+      * PostForm will change based on formType
 
-### TextPostForm
+        * TextPostForm
 ![](https://s33.postimg.cc/mqxz9mahb/Text_Post_Form.png)
 
-### ImagePostForm
+        * ImagePostForm
 ![](https://s33.postimg.cc/4o4wiku3z/Image_Post_Form.png)
 
 # Session
