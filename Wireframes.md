@@ -1,7 +1,11 @@
-# Login
+# SignUp / Login / Logout
 
 ![](https://s33.postimg.cc/69rzfojov/Logout.png)
 
 # Dashboard
 
-![](https://s22.postimg.cc/nhukztzfl/Screen_Shot_2018-05-30_at_4.51.46_AM.png)
+![](https://s33.postimg.cc/70kpl2933/Post_Index_Post_Index_Item.png)
+
+# PostShow
+
+![](https://s33.postimg.cc/70kpl2933/Post_Index_Post_Index_Item.png)
