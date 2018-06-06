@@ -19,6 +19,14 @@
         body: "",
         imageUrl: "www.imgur.com/myfancyshoeurl"
         userId: 2
+      },
+      3: {
+        id: 3,
+        postType: "text",
+        title: "Mood"
+        body: "Someone insulted my hair and now I'm mad",
+        imageUrl: ""
+        userId: 2
       }
     },
 
@@ -29,14 +37,16 @@
         username: "Yoshikage Kira",
         email: "KillerQueen@jojo.com",
         imageUrl: "",
-        bio: "I just want a quiet life."
+        bio: "I just want a quiet life.",
+        postIds: [1]
       },
       2: {
         id: 2,
         username: "Josuke HigaShikata",
         email: "CrazyDiamond@jojo.com",
         imageUrl: "",
-        bio: "I am scared of turtles."
+        bio: "I am scared of turtles.",
+        postIds: [2, 3]
       }
     },
 
