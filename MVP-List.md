@@ -19,7 +19,7 @@ RumTumTugger is a Tumblr clone that allows users to create and like posts with t
 
 
 ## 3. Feed (06/11/2018, 2 days)
-  * Users have a feed of their followed users's posts
+  * Users have a feed of their followed users posts
   * Infinite scrolling feature (bonus)
   * Adequate styling
   * Smooth, bug-free navigation
