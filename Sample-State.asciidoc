@@ -23,6 +23,7 @@
     },
 
     users: {
+
       1: {
         id: 1,
         username: "Yoshikage Kira",
@@ -30,7 +31,6 @@
         imageUrl: "",
         bio: "I just want a quiet life."
       },
-
       2: {
         id: 2,
         username: "Josuke HigaShikata",
@@ -41,13 +41,12 @@
     },
 
     likes: {
-       
+
        1:  {
          id: 1,
          postId: 1,
          userId: 2
        },
-
        2:  {
          id: 2,
          postId: 2,
@@ -63,7 +62,6 @@
          followeeId: 1,
          followerId: 2
        },
-
        2:  {
          id: 2,
          followeeId: 2,
@@ -78,12 +76,10 @@
          id: 1,
          tag: "unpopular opinions"
        },
-
        2:  {
          id: 2,
          tag: "confessions"
        },
-
        3:  {
          id: 3,
          tag: "turtles"
@@ -98,25 +94,21 @@
         postId: 1,
         tagId: 1
       },
-
       2:  {
         id: 2,
         postId: 1,
         tagId: 2
       },
-
       3:  {
         id: 3,
         postId: 2,
         tagId: 1
-      },
-      
+      },      
       4:  {
         id: 4,
         postId: 2,
         tagId: 2
       },
-
       5:  {
         id: 5,
         postId: 2,
