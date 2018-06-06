@@ -23,6 +23,10 @@
     * `PostFormContainer` + `PostForm`
     * Route: `/#/post/new`
 
+![](https://s33.postimg.cc/mqxz9mahb/Text_Post_Form.png)
+
+![](https://s33.postimg.cc/4o4wiku3z/Image_Post_Form.png)
+
 # Session
 * `SessionFormContainer` + `SessionForm`
 Route: `/#/login` and `/#/signup`
