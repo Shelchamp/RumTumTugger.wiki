@@ -4,6 +4,7 @@
 | --------------- |:-------------:| ------------------------:|
 | id              |   integer     |   not null, primary key  |
 | username        |   string      |   unique, not null, indexed      |
+| email           |   string      |   unique, not null, indexed
 | image_url       |   string      |                          |
 | bio             |   text        |                          |
 | password_digest |   string      |   not null               |
@@ -24,8 +25,9 @@
 | column name     | data type     | details                  |
 | --------------- |:-------------:| ------------------------:|
 | id              |   integer     |   not null, primary key  |
-| title           |   string      |   not null               |
-| body            |   text        |   not null               |
+| title           |   string      |                          |
+| body            |   text        |                          |
+| image_url       |   string      |                          |
 | user_id         |   integer     |   foreign key (references users), not null, indexed      |
 
 ### tags
