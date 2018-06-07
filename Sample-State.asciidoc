@@ -2,7 +2,6 @@
 ```js
 {
   entities: {
-
     posts: {
       1: {
         id: 1,
@@ -29,9 +28,7 @@
         userId: 2
       }
     },
-
     users: {
-
       1: {
         id: 1,
         username: "Yoshikage Kira",
@@ -49,9 +46,7 @@
         postIds: [2, 3]
       }
     },
-
     likes: {
-
        1:  {
          id: 1,
          postId: 1,
@@ -61,12 +56,9 @@
          id: 2,
          postId: 2,
          userId: 2
-       }
-   
+       }  
     },
-
     followers: {
-       
        1:  {
          id: 1,
          followeeId: 1,
@@ -76,12 +68,9 @@
          id: 2,
          followeeId: 2,
          followerId: 1
-       }
-   
+       }  
     },
-
-   tags: {
-       
+    tags: {       
        1:  {
          id: 1,
          tag: "unpopular opinions"
@@ -94,11 +83,8 @@
          id: 3,
          tag: "turtles"
        }
-   
     },
-
-    taggings: {
-       
+    taggings: {     
       1:  {
         id: 1,
         postId: 1,
@@ -123,20 +109,17 @@
         id: 5,
         postId: 2,
         tagId: 3
-      }
-     
-    },
-
-    ui: {
-      loading: true/false
-    },
-
-    errors: {
-      login: ["Incorrect username/password combination"]
-
-    },
-
-    session: { currentUserId: 2 }
+      }   
+    }   
+  },
+  ui: {
+    loading: true/false
+  },
+  errors: {
+    login: ["Incorrect username/password combination"]
+  },
+  session: { 
+    currentUserId: 2 
   }
 }
 ```
