@@ -9,7 +9,7 @@
 * /signup - shows page to create user
 * /feed - user's feed that shows posts
 * /users/:userId - user's page
-* /posts/new - create post
+* /feed/new - create post (form will be on the feed)
 * /posts/:postId - show a specific post
 * /posts/:postId/edit - edit a post (bonus)
 
