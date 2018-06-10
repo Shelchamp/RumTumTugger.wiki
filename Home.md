@@ -2,7 +2,7 @@ Welcome to the RumTumTugger wiki!
 
 # RumTumTugger Design Documents
 
-RumTumTugger (not)Live
+[RumTumTugger Live](https://rumtumtugger.herokuapp.com/#/)
 
 * [Component Hierarchy with Wireframes](https://github.com/Shelchamp/RumTumTugger/wiki/Component-Hierarchy-with-Wireframes)
 * [Database Schema](https://github.com/Shelchamp/RumTumTugger/wiki/Database-Schema)
